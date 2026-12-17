@@ -1,0 +1,28 @@
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Figma - temporary files
+*.tmp
+*.bak
+*.swp
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.temp
+~$*
+
+# System files
+.DS_Store
+
+# Build files
+bin/
+obj/
+dist/
+build/
